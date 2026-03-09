@@ -1,0 +1,27 @@
+﻿using ConsoleApp33;
+
+Aluno matricula  = new Aluno();
+Console.WriteLine("Digite a matricula do aluno:");
+Console.WriteLine("Digite o nome do aluno:");
+Console.WriteLine("Digite a idade do aluno:");
+
+Professor professor = new Professor();
+Console.WriteLine("Digite o codigo do professor:");
+Console.WriteLine("Digite o nome do professor:");
+Console.WriteLine("Digite a formacão do professor:");
+
+Disciplina disciplina = new Disciplina();
+Console.WriteLine("Digite o codigo da disciplina:");
+Console.WriteLine("Digite o nome da disciplina:");
+Console.WriteLine("Digite a carga horária da disciplina:");
+
+Notas notas = new Notas();
+Console.WriteLine("Digite a nota 1 do aluno:");
+Console.WriteLine("Digite a nota 2 do aluno:");
+Console.WriteLine("Digite a nota 3 do aluno:");
+
+
+Boletim boletim = new Boletim();
+Boletim._aluno.nomealuno = "Ana";
+Boletim._aluno.idadealuno = 20;
+Boletim._aluno.matriculaaluno = 12345;
